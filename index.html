@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jenita J | Software Developer</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">JJ</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-content">
+      <div class="hero-photo-wrap">
+        <div class="photo-ring"></div>
+        <div class="hero-photo" id="heroPhoto">
+          <!-- Profile photo placeholder — replace src with your actual photo -->
+          <img src="images/jenita.jpeg" alt="Jenita J" onerror="this.parentElement.classList.add('no-photo')"/>
+          <div class="photo-initials">JJ</div>
+        </div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-tag">Hello, I'm</p>
+        <h1 class="hero-name">Jenita J</h1>
+        <h2 class="hero-title" id="typedTitle"></h2>
+        <p class="hero-tagline">B.E. ECE Graduate · CGPA 8.85 · 3× National Award Winner</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#contact" class="btn-outline">Hire Me</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://linkedin.com/in/jenitaj05" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/jenita2005" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="mailto:jenitaj2005@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">01 — About Me</div>
+      <h2 class="section-title">Who I Am</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a <strong>motivated fresher Software Developer</strong> from Tirunelveli, Tamil Nadu, graduating in June 2026 from Jayaraj Annapackiam CSI College of Engineering (Anna University) with a CGPA of <strong>8.85</strong>.</p>
+          <p>With hands-on experience in <strong>React.js, JavaScript, Python, and AI/ML</strong>, I love building responsive web applications and intelligent data-driven solutions. I'm a 3× National-Level Award winner and passionate about creating technology that makes a difference.</p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-num">8.85</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">3×</span>
+              <span class="stat-label">National Awards</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Internships</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">3</span>
+              <span class="stat-label">Projects</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-edu">
+          <h3>Education</h3>
+          <div class="edu-item">
+            <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div>
+              <strong>B.E. – Electronics & Communication Engineering</strong>
+              <p>Jayaraj Annapackiam CSI College of Engineering, Anna University</p>
+              <span class="edu-meta">CGPA: 8.85 | Jun 2026</span>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-icon"><i class="fas fa-school"></i></div>
+            <div>
+              <strong>Higher Secondary (Bio-Maths)</strong>
+              <p>Amir Jamal HR SEC School, Idayankulam</p>
+              <span class="edu-meta">GPA: 70%</span>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-icon"><i class="fas fa-book"></i></div>
+            <div>
+              <strong>Secondary Education</strong>
+              <p>Amir Jamal HR SEC School, Idayankulam</p>
+              <span class="edu-meta">GPA: 73%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">02 — Skills</div>
+      <h2 class="section-title">Technical Expertise</h2>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+          <h3>Programming Languages</h3>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-palette"></i></div>
+          <h3>Frontend Development</h3>
+          <div class="skill-tags">
+            <span class="tag">React.js</span>
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Flexbox</span>
+            <span class="tag">CSS Grid</span>
+            <span class="tag">CSS Animations</span>
+            <span class="tag">Responsive Design</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-database"></i></div>
+          <h3>Database</h3>
+          <div class="skill-tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-tools"></i></div>
+          <h3>Tools & Frameworks</h3>
+          <div class="skill-tags">
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Chrome DevTools</span>
+            <span class="tag">TSMASTER68</span>
+          </div>
+        </div>
+
+        <div class="skill-category highlight-card">
+          <div class="skill-cat-icon"><i class="fas fa-brain"></i></div>
+          <h3>AI / Machine Learning</h3>
+          <div class="skill-tags">
+            <span class="tag tag-ml">Python</span>
+            <span class="tag tag-ml">OpenCV</span>
+            <span class="tag tag-ml">Scikit-learn</span>
+            <span class="tag tag-ml">Random Forest</span>
+            <span class="tag tag-ml">Logistic Regression</span>
+            <span class="tag tag-ml">SVM</span>
+            <span class="tag tag-ml">Data Preprocessing</span>
+            <span class="tag tag-ml">Predictive Modeling</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">03 — Projects</div>
+      <h2 class="section-title">My Work</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-shopping-cart"></i></div>
+          <div class="project-num">01</div>
+          <h3>E-Commerce Website</h3>
+          <p>Full-featured e-commerce app with product listing, search, filter, and cart functionality. Fully responsive layout using CSS Grid and Flexbox.</p>
+          <div class="project-tech">
+            <span>React.js</span><span>JavaScript</span><span>CSS3</span><span>MySQL</span>
+          </div>
+          <ul class="project-points">
+            <li>React.js hooks for dynamic UI</li>
+            <li>MySQL database via REST API backend</li>
+            <li>Responsive across all devices</li>
+          </ul>
+          <a href="https://github.com/jenita2005" class="project-link" target="_blank">
+            <i class="fab fa-github"></i> View Code
+          </a>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-icon"><i class="fas fa-tint"></i></div>
+          <div class="project-num">02</div>
+          <div class="project-badge">🏆 National Award</div>
+          <h3>Water-Borne Disease Prediction</h3>
+          <p>AI/ML model to forecast disease likelihood based on water quality data — supporting preventive health measures.</p>
+          <div class="project-tech">
+            <span>Python</span><span>Scikit-learn</span><span>Random Forest</span>
+          </div>
+          <ul class="project-points">
+            <li>Collected & preprocessed water quality data (pH, turbidity, temperature)</li>
+            <li>Random Forest Classifier for accurate prediction</li>
+            <li>Won 2× National-Level Awards</li>
+          </ul>
+          <a href="https://github.com/jenita2005" class="project-link" target="_blank">
+            <i class="fab fa-github"></i> View Code
+          </a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-fire"></i></div>
+          <div class="project-num">03</div>
+          <div class="project-badge">🏆 National Award</div>
+          <h3>Fire Detection System</h3>
+          <p>Real-time fire detection system using computer vision — lightweight and accurate for early safety alerting.</p>
+          <div class="project-tech">
+            <span>Python</span><span>OpenCV</span><span>Color Thresholding</span>
+          </div>
+          <ul class="project-points">
+            <li>HSV color range analysis on video frames</li>
+            <li>Contour detection for precise fire localization</li>
+            <li>Won National-Level Mini Project Expo</li>
+          </ul>
+          <a href="https://github.com/jenita2005" class="project-link" target="_blank">
+            <i class="fab fa-github"></i> View Code
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-label">04 — Experience</div>
+      <h2 class="section-title">Internships</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Frontend Developer Intern</h3>
+              <span class="timeline-duration">1 Month</span>
+            </div>
+            <p class="timeline-company"><i class="fas fa-building"></i> RORIRI IT Park and Software Solutions</p>
+            <ul>
+              <li>Designed and implemented responsive web interfaces using HTML5, CSS3, and JavaScript.</li>
+              <li>Built user-friendly, visually appealing web pages with focus on UI/UX best practices.</li>
+              <li>Collaborated on client projects to enhance frontend functionality and responsiveness.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>UI/UX</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Data Science Intern</h3>
+              <span class="timeline-duration">15 Days</span>
+            </div>
+            <p class="timeline-company"><i class="fas fa-building"></i> AK Infopark, Nagercoil</p>
+            <ul>
+              <li>Completed hands-on training in Python, data analysis, and machine learning techniques.</li>
+              <li>Applied Scikit-learn algorithms to build and evaluate predictive models on real-world data.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Python</span><span>Scikit-learn</span><span>Data Analysis</span><span>ML</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Certifications -->
+      <div class="cert-section">
+        <h3>Certifications</h3>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <i class="fas fa-certificate"></i>
+            <div>
+              <strong>Data Science with Python</strong>
+              <p>AK Infopark, Nagercoil</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <i class="fas fa-certificate"></i>
+            <div>
+              <strong>Frontend Development Intern</strong>
+              <p>RORIRI IT Park & Software</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AWARDS -->
+  <section class="awards section" id="awards">
+    <div class="container">
+      <div class="section-label">05 — Recognition</div>
+      <h2 class="section-title">Awards & Achievements</h2>
+      <div class="awards-grid">
+
+        <div class="award-card">
+          <div class="award-medal">🥈</div>
+          <h3>IInd Place – Paper Presentation</h3>
+          <p class="award-project">Water-Borne Disease Prediction</p>
+          <p class="award-org">National Level · Dr. G.U. Pope College of Engineering</p>
+        </div>
+
+        <div class="award-card">
+          <div class="award-medal">🥈</div>
+          <h3>IInd Place – Mini Project Expo</h3>
+          <p class="award-project">Fire Detection System</p>
+          <p class="award-org">National Level · Dr. G.U. Pope College of Engineering</p>
+        </div>
+
+        <div class="award-card">
+          <div class="award-medal">🥈</div>
+          <h3>IInd Place – Project Showcase</h3>
+          <p class="award-project">Water-Borne Disease Prediction using AI</p>
+          <p class="award-org">National Level · VV College of Engineering</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">06 — Contact</div>
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="contact-sub">Open to Software Developer and Frontend Developer opportunities. Let's connect!</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <a href="tel:+916369613675" class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+91 6369613675</span>
+          </a>
+          <a href="mailto:jenitaj2005@gmail.com" class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>jenitaj2005@gmail.com</span>
+          </a>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Tirunelveli, Tamil Nadu</span>
+          </div>
+          <a href="https://linkedin.com/in/jenitaj05" target="_blank" class="contact-item">
+            <i class="fab fa-linkedin-in"></i>
+            <span>linkedin.com/in/jenitaj05</span>
+          </a>
+          <a href="https://github.com/jenita2005" target="_blank" class="contact-item">
+            <i class="fab fa-github"></i>
+            <span>github.com/jenita2005</span>
+          </a>
+        </div>
+        <form class="contact-form" onsubmit="handleForm(event)">
+          <input type="text" placeholder="Your Name" required/>
+          <input type="email" placeholder="Your Email" required/>
+          <input type="text" placeholder="Subject"/>
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Jenita J · Designed & Developed with ❤️</p>
+    <p class="footer-sub">Software Developer | Tirunelveli, Tamil Nadu</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
